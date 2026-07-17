@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Shows</title>
+</head>
+<body>
+    <script src="app.js"></script>
+
+    <!-- Área principal con las tres columnas 🎤📹💡 -->
+    <main>
+        <section id="columna-audio">
+            <h2>Audio</h2>
+            <ul id="lista-audio"></ul>
+        </section>
+
+        <section id="columna-video">
+            <h2>Video</h2>
+            <ul id="lista-video"></ul>
+        </section>
+
+        <section id="columna-luces">
+            <h2>Luces y Cámara</h2>
+            <ul id="lista-luces"></ul>
+        </section>
+    </main>
+
+<!-- Panel lateral derecho para agregar ítems ➕ -->
+    <aside>
+        <h2>Agregar Tarea</h2>
+        <input type="text" id="nueva-tarea" placeholder="Escribe una tarea...">
+        
+        <!-- Menú desplegable para elegir el área 🗂️ -->
+        <select id="area-tarea">
+            <option value="audio">Audio</option>
+            <option value="video">Video</option>
+            <option value="luces">Luces y Cámara</option>
+        </select>
+
+        <button id="btn-agregar">Agregar</button>
+    </aside>
+    <!-- Barra inferior con las fases del show 🔘 -->
+<!-- Barra inferior con las fases del show 🔘 -->
+    <footer>
+        <button id="btn-loadin">Load in</button>
+        <button id="btn-prueba">Prueba</button>
+        <button id="btn-show">Show</button>
+        <button id="btn-loadout">Load out</button>
+    </footer>
+</body>
+</html>

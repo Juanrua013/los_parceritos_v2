@@ -1,0 +1,78 @@
+/* Configuraciones básicas y fondo oscuro */
+body {
+    display: grid;
+    grid-template-columns: 1fr 300px; /* El área principal toma el espacio sobrante, el panel derecho toma 300px */
+    grid-template-rows: 1fr 80px; /* El contenido toma el espacio sobrante, la barra inferior toma 80px */
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Área principal (Contenedor de las 3 columnas) */
+main {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    display: flex; /* Coloca las 3 columnas una al lado de la otra */
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Cada una de las 3 columnas (Audio, Video, Luces) */
+section {
+    flex: 1; /* Hace que las 3 columnas midan exactamente lo mismo */
+    background-color: #2a2a2a;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Panel lateral derecho (Agregar tarea) */
+aside {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-left: 2px solid #333;
+}
+
+/* Barra inferior (Fases del show) */
+footer {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+    background-color: #1e1e1e;
+    display: flex;
+    justify-content: space-around; /* Separa los botones equitativamente */
+    align-items: center;
+    border-top: 2px solid #333;
+}
+
+/* Estilos de los botones y el input */
+button {
+    padding: 10px 20px;
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #005a9e;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 4px;
+    border: none;
+    box-sizing: border-box;
+}
+
+/* Estilo para las listas de tareas */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
