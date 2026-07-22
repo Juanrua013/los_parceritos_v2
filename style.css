@@ -28,12 +28,40 @@ section {
 }
 
 /* Panel lateral derecho (Agregar tarea) */
+/* --- Ajustes para el panel derecho (Aside) --- */
+
 aside {
-    grid-column: 2 / 3;
-    grid-row: 1 / 2;
-    background-color: #1e1e1e;
-    padding: 20px;
-    border-left: 2px solid #333;
+    display: flex; /* Usamos flexbox para organizar verticalmente */
+    flex-direction: column;
+    justify-content: space-between; /* Empuja el formulario arriba y el artista abajo */
+    height: 100%; /* Asegura que ocupe todo el alto disponible arriba del footer */
+}
+
+/* Estilos para el contenedor de agregar tarea */
+.contenedor-formulario {
+    /* Mantenemos el estilo existente */
+}
+
+/* 🌟 Nuevos estilos para la sección de info del artista 🌟 */
+.contenedor-artista {
+    margin-top: 20px; /* Separa un poco del formulario si la pantalla es baja */
+    padding-top: 15px;
+    border-top: 1px solid #444; /* Línea sutil de separación */
+    text-align: center;
+}
+
+.imagen-artista {
+    max-width: 100%; /* Se asegura de que la imagen no se salga de la caja */
+    height: auto;
+    border-radius: 8px; /* Bordes redondeados para que se vea más moderno */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* Sombra suave para darle profundidad */
+    margin-bottom: 10px;
+}
+
+.caption-artista {
+    font-size: 0.9em;
+    color: #b0b0b0; /* Color gris suave para el texto de información */
+    margin: 0;
 }
 
 /* Barra inferior (Fases del show) */
@@ -71,8 +99,50 @@ input {
     box-sizing: border-box;
 }
 
+input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+}
+
 /* Estilo para las listas de tareas */
 ul {
     list-style-type: none;
     padding: 0;
+
+}
+
+/* --- Estilos para Drag & Drop --- */
+li {
+    /* 1. Reglas de diseño (alineación horizontal) */
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+    font-size: 1.1em; 
+    margin-bottom: 10px; 
+    
+    /* 2. Reglas de Drag & Drop */
+    cursor: grab; 
+    transition: opacity 0.2s ease; 
+}
+
+/* Estilo para el elemento que se está moviendo actualmente */
+li.arrastrando {
+    opacity: 0.5; /* Lo hacemos semi-transparente */
+    cursor: grabbing; /* Muestra una manito cerrada al arrastrar */
+    border: 2px dashed #888; /* Opcional: Un borde punteado para resaltar */
+}
+
+/* Botón de borrar tarea */
+.btn-borrar {
+    margin-left: auto; /* Empuja el botón hacia la derecha */
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    opacity: 0.5; /* Se ve medio transparente */
+}
+
+.btn-borrar:hover {
+    opacity: 1; /* Se aclara al pasar el mouse */
 }

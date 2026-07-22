@@ -7,7 +7,7 @@
     <title>Gestor de Shows</title>
 </head>
 <body>
-    <script src="app.js"></script>
+
 
     <!-- Área principal con las tres columnas 🎤📹💡 -->
     <main>
@@ -27,12 +27,14 @@
         </section>
     </main>
 
-<!-- Panel lateral derecho para agregar ítems ➕ -->
-    <aside>
+
+<!-- Panel lateral derecho para agregar ítems y ver info del Artista ➕🎨 -->
+<aside>
+    <!-- Mantenemos la sección de agregar tarea arriba -->
+    <div class="contenedor-formulario">
         <h2>Agregar Tarea</h2>
         <input type="text" id="nueva-tarea" placeholder="Escribe una tarea...">
         
-        <!-- Menú desplegable para elegir el área 🗂️ -->
         <select id="area-tarea">
             <option value="audio">Audio</option>
             <option value="video">Video</option>
@@ -40,7 +42,18 @@
         </select>
 
         <button id="btn-agregar">Agregar</button>
-    </aside>
+    </div>
+
+    <!-- 🌟 NUEVA SECCIÓN: Info del Tour/Artista 🌟 -->
+
+    <div class="contenedor-artista">
+        <h2>Artista / Tour</h2>
+        <!-- Reemplaza 'ruta/a/tu/imagen.jpg' por la ubicación real de tu foto -->
+
+        <img src="cucuta.png" alt="Imagen del Tour Cúcuta" class="imagen-artista">
+        <p class="caption-artista">Tour: los parceritos tour | Artista:los parceritos </p>
+    </div>
+</aside>
     <!-- Barra inferior con las fases del show 🔘 -->
 <!-- Barra inferior con las fases del show 🔘 -->
     <footer>
@@ -49,5 +62,6 @@
         <button id="btn-show">Show</button>
         <button id="btn-loadout">Load out</button>
     </footer>
+    <script src="app.js"></script>
 </body>
 </html>
